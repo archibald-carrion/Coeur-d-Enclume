@@ -1,0 +1,17 @@
+[package]
+name = "coeur-d-enclume"
+version = "0.1.0"
+description = "Cœur-d'Enclume — a dwarven ledger for 5/3/1 strength training"
+edition = "2021"
+
+[lib]
+name = "coeur_d_enclume_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

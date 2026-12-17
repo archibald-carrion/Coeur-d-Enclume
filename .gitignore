@@ -1,0 +1,29 @@
+# --- build output & dependencies ---
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+.DS_Store
+
+# --- personal data: never commit ---
+# Your own files (spreadsheet, Samsung Health exports…) live in personal/
+user/
+
+# Samsung Health export (health data: steps, distance, profile, devices)
+samsung_health_export/
+**/com.samsung.health.*.csv
+**/com.samsung.shealth.*.csv
+
+# Ledger saves and backups, if one is ever copied into the project
+# (the app itself saves to ~/.local/share/com.archibald.deephold/)
+ledger*.json
+manual-backups/
+
+# Original training spreadsheet with personal numbers (in case it lands outside personal/)
+Training_Program_updated.ods
+
+# Editor / local settings
+.vscode/
+.idea/
+.claude/settings.local.json
